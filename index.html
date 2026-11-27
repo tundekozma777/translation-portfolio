@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#122a37">
+  <meta name="description" content="Tünde Kozma — Hungarian translation, linguistic quality assurance and multilingual language support. English, Hungarian and Greek.">
+  <title>Tünde Kozma | Translator &amp; Language Specialist</title>
+  <style>
+    :root { --ink:#172c35; --mid:#556a70; --muted:#6d7775; --cream:#faf8f3; --paper:#ffffff; --sea:#e9f0ee; --line:#dbe4df; --gold:#a57443; --gold-light:#f5eee4; --radius:18px; }
+    *, *::before, *::after { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--cream); color:var(--ink); font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; line-height:1.65; -webkit-font-smoothing:antialiased; }
+    a { color:inherit; }
+    a:focus-visible, button:focus-visible, summary:focus-visible { outline:3px solid var(--gold); outline-offset:4px; }
+    .container { max-width:1140px; margin-inline:auto; padding-inline:clamp(24px,5vw,54px); }
+    header { background:var(--cream); position:relative; z-index:2; }
+    .nav { display:flex; align-items:center; justify-content:space-between; gap:24px; min-height:88px; border-bottom:1px solid #dde3de; }
+    .brand { font-family:Georgia,"Times New Roman",serif; font-size:26px; text-decoration:none; font-weight:600; letter-spacing:-.7px; }
+    .brand span { color:var(--gold); }
+    .navlinks { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:clamp(14px,2.7vw,36px); align-items:center; }
+    .navlinks a { text-decoration:none; font-size:13px; font-weight:650; letter-spacing:.055em; color:var(--mid); }
+    .navlinks a:hover { color:var(--gold); }
+    .navlinks .navcontact { border:1px solid #b9c9c6; border-radius:30px; padding:8px 17px; color:var(--ink); }
+    .eyebrow { color:var(--gold); font-weight:800; letter-spacing:.18em; text-transform:uppercase; font-size:11px; margin:0 0 20px; }
+    h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:400; letter-spacing:-.045em; line-height:1.12; }
+    h1 { font-size:clamp(51px,6.4vw,88px); margin:0 0 22px; max-width:720px; }
+    h1 em { font-weight:400; color:#a4764c; }
+    h2 { font-size:clamp(38px,4.5vw,57px); margin:0 0 17px; }
+    h3 { font-size:25px; margin:0 0 8px; }
+    .hero { padding:clamp(68px,9vw,130px) 0 clamp(60px,7vw,110px); }
+    .hero-layout { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(280px,.75fr); gap:clamp(35px,5vw,85px); align-items:center; }
+    .hero-sub { max-width:640px; color:var(--mid); font-size:18px; margin:0 0 34px; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+    .btn { display:inline-flex; align-items:center; gap:12px; background:var(--ink); border:1px solid var(--ink); color:white; padding:13px 21px; border-radius:7px; text-decoration:none; font-weight:700; font-size:13px; letter-spacing:.015em; transition:transform .2s ease, background .2s ease; }
+    .btn:hover { background:#284c58; transform:translateY(-2px); }
+    .btn.secondary { color:var(--ink); background:transparent; border-color:#bdccc8; }
+    .btn.secondary:hover { background:#ecf0ed; }
+    .language-card { background:var(--ink); color:#f9f7f0; padding:40px 36px 34px; border-radius:var(--radius); min-height:385px; display:flex; flex-direction:column; justify-content:space-between; box-shadow:16px 16px 0 #e5e8e2; }
+    .language-card .top { letter-spacing:.19em; text-transform:uppercase; font-weight:750; font-size:11px; color:#bcd0d0; }
+    .language-card .ornament { color:#c39d70; font-family:Georgia,serif; font-size:82px; line-height:.85; }
+    .language-card ul { list-style:none; padding:0; margin:0; }
+    .language-card li { display:flex; justify-content:space-between; gap:10px; padding:12px 0; border-top:1px solid #42606a; font-size:15px; }
+    .language-card li:last-child { padding-bottom:0; }
+    .language-card strong { font-weight:500; color:#d4ddd9; font-size:12px; }
+    .divider { height:1px; background:#d9e2dc; }
+    section { padding:94px 0; }
+    .section-intro { display:flex; justify-content:space-between; align-items:end; gap:25px; margin-bottom:32px; }
+    .section-intro > p { max-width:380px; margin:0 0 9px; color:var(--mid); }
+    .about { background:var(--sea); }
+    .about-grid { display:grid; grid-template-columns: minmax(0,1fr) minmax(280px,.7fr); gap:70px; align-items:start; }
+    .about-copy p { font-size:17px; color:#465c5e; max-width:720px; margin:0 0 20px; }
+    .qualification { padding:29px 32px; background:white; border-radius:var(--radius); border:1px solid #dbe6e1; }
+    .qualification .tag { display:block; margin-bottom:10px; color:#a57443; font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:.15em; }
+    .qualification strong { font-family:Georgia,serif; font-weight:400; font-size:23px; display:block; line-height:1.27; }
+    .qualification p { color:var(--muted); font-size:14px; margin:12px 0 0; }
+    .services { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:17px; }
+    .service { background:white; border:1px solid var(--line); border-radius:14px; padding:30px 26px; }
+    .service-num { color:var(--gold); font-size:12px; letter-spacing:.12em; font-weight:700; display:block; margin-bottom:30px; }
+    .service p { color:var(--mid); font-size:14px; margin:10px 0 0; }
+    .samples { background:#f0f3ef; }
+    .sample-intro { color:var(--mid); max-width:700px; margin:0 0 35px; }
+    .samples-grid { display:grid; grid-template-columns:1fr; gap:22px; }
+    .sample { background:white; border:1px solid #d9e2de; border-radius:16px; overflow:hidden; box-shadow:0 8px 26px rgba(20,45,50,.035); }
+    .sample-header { padding:25px 28px 18px; display:flex; justify-content:space-between; gap:20px; align-items:center; border-bottom:1px solid #e4eae6; }
+    .sample-header h3 { margin:0; font-size:26px; }
+    .sample-header p { font-size:13px; color:var(--muted); margin:5px 0 0; }
+    .pair { background:#f4eee3; color:#8b6643; border-radius:25px; font-size:11px; white-space:nowrap; font-weight:800; letter-spacing:.06em; padding:9px 12px; }
+    .sample-content { display:grid; grid-template-columns:1fr 1fr; }
+    .pane { padding:26px 28px 29px; min-width:0; }
+    .pane + .pane { border-left:1px solid #e6ebe8; background:#fafbf9; }
+    .pane small { font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:.15em; color:#7b9291; }
+    .pane p { white-space:pre-wrap; font-size:15px; line-height:1.85; color:#29414b; margin:14px 0 0; }
+    .sample-notice { font-size:13px; color:#657874; margin:23px 0 0; padding-left:15px; border-left:2px solid #c0cfc9; }
+    .timeline { display:grid; grid-template-columns:1fr 1fr; column-gap:60px; row-gap:0; margin-top:40px; }
+    .job { display:grid; grid-template-columns:124px 1fr; gap:16px; border-top:1px solid #dae3dd; padding:24px 0; }
+    .job time { color:#a57443; font-weight:700; font-size:13px; }
+    .job h3 { font-family:ui-sans-serif,system-ui,sans-serif; font-size:16px; font-weight:700; letter-spacing:0; margin:0 0 5px; }
+    .job p { color:var(--mid); font-size:14px; margin:0; }
+    .contact { background:var(--ink); color:#fff; text-align:center; }
+    .contact .eyebrow { color:#c9a87a; }
+    .contact h2 { max-width:750px; margin:0 auto 19px; }
+    .contact p { color:#cfdbd8; max-width:620px; margin:0 auto 28px; }
+    .contact .btn { background:#f3efe6; color:var(--ink); border-color:#f3efe6; }
+    .contact .btn:hover { background:white; }
+    .email { display:block; margin-top:20px; font-size:14px; color:#d8e6df; overflow-wrap:anywhere; }
+    footer { background:#0e212c; color:#9eb1b2; }
+    .footer { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; padding-block:22px; font-size:12px; }
+    .footer a { text-decoration:none; color:#e0e8e3; }
+    @media(max-width:850px) {
+      .hero-layout { grid-template-columns:1fr; }
+      .language-card { min-height:auto; box-shadow:8px 8px 0 #e5e8e2; }
+      .language-card .ornament { margin:30px 0 20px; }
+      .about-grid { grid-template-columns:1fr; gap:27px; }
+      .services { grid-template-columns:1fr 1fr; }
+      .timeline { grid-template-columns:1fr; }
+    }
+    @media(max-width:620px) {
+      .nav { min-height:75px; align-items:flex-start; padding-top:22px; padding-bottom:19px; flex-wrap:wrap; gap:13px; }
+      .brand { font-size:23px; }
+      .navlinks { gap:13px; justify-content:flex-start; }
+      .navlinks a { font-size:12px; }
+      .navlinks .navcontact { padding:5px 11px; }
+      .hero { padding-top:75px; }
+      .hero-sub { font-size:16px; }
+      .section-intro { display:block; }
+      .services { grid-template-columns:1fr; }
+      section { padding:68px 0; }
+      .sample-header { align-items:flex-start; flex-wrap:wrap; }
+      .sample-content { grid-template-columns:1fr; }
+      .pane + .pane { border-left:0; border-top:1px solid #e6ebe8; }
+      .job { grid-template-columns:100px 1fr; gap:10px; }
+      .contact h2 { font-size:43px; }
+    }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .btn { transition:none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Tünde Kozma, homepage">Tünde <span>Kozma.</span></a>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#services">Expertise</a>
+        <a href="#samples">Samples</a>
+        <a href="#experience">Experience</a>
+        <a class="navcontact" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="top">
+    <div class="container hero">
+      <div class="hero-layout">
+        <div>
+          <p class="eyebrow">Hungarian translator &amp; language specialist</p>
+          <h1>Every word matters. <em>So does its meaning.</em></h1>
+          <p class="hero-sub">Translation, transcription and language quality assurance with a focus on clarity, accuracy and natural Hungarian. Based in Greece, working remotely with international teams.</p>
+          <div class="actions">
+            <a class="btn" href="#samples">Explore translation samples <span aria-hidden="true">↗</span></a>
+            <a class="btn secondary" href="cv.html" target="_blank" rel="noopener">View my CV <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <aside class="language-card" aria-label="Languages">
+          <div class="top">Working languages</div>
+          <div class="ornament" aria-hidden="true">“</div>
+          <ul>
+            <li><span>Hungarian</span><strong>Native</strong></li>
+            <li><span>English</span><strong>Fluent</strong></li>
+            <li><span>Greek</span><strong>Fluent</strong></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+    <div class="container"><div class="divider"></div></div>
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <p class="eyebrow">A little about me</p>
+          <h2>Language work shaped by real-world experience.</h2>
+          <p>I'm Tünde Kozma, a native Hungarian speaker with experience in translation, transcription and linguistic quality assurance. My translation background began at Dunaferr Rt.'s EU Integration Office, followed by freelance translation work during my university studies.</p>
+          <p>My professional experience also includes the travel sector in Greece, Hungarian transcription at RWS and Hungarian transcription quality assurance at Appen. I value precise terminology, clear communication and dependable work.</p>
+        </div>
+        <div class="qualification">
+          <span class="tag">Education</span>
+          <strong>BA in International Relations</strong>
+          <p>Milton Friedman University<br>Budapest, Hungary<br>2001–2006</p>
+        </div>
+      </div>
+    </section>
+    <section id="services">
+      <div class="container">
+        <div class="section-intro">
+          <div><p class="eyebrow">Expertise</p><h2>What I can help with</h2></div>
+          <p>Language support informed by translation, administrative communication and quality review.</p>
+        </div>
+        <div class="services">
+          <article class="service"><span class="service-num">01 / TRANSLATION</span><h3>Translation</h3><p>English–Hungarian written communication, with attention to meaning, tone and readability.</p></article>
+          <article class="service"><span class="service-num">02 / LINGUISTIC REVIEW</span><h3>Review &amp; proofreading</h3><p>Text checks for consistency, grammar, terminology and natural language.</p></article>
+          <article class="service"><span class="service-num">03 / LANGUAGE DATA</span><h3>Transcription &amp; QA</h3><p>Experience with Hungarian transcription and quality checks on language-related projects.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="samples" id="samples">
+      <div class="container">
+        <p class="eyebrow">Selected writing &amp; translation samples</p>
+        <h2>From source to sense.</h2>
+        <p class="sample-intro">Short, self-initiated demonstrations of different text types and language directions. These are illustrative pieces, not excerpts from confidential client work.</p>
+        <div class="samples-grid">
+          <article class="sample">
+            <div class="sample-header"><div><h3>Business correspondence</h3><p>Professional communication · sample 01</p></div><span class="pair">EN → HU</span></div>
+            <div class="sample-content">
+              <div class="pane" lang="en"><small>English · source</small><p>Thank you for contacting our team. To prepare an accurate quotation, please send us a brief description of the requested service, your preferred delivery date, and any technical specifications. We will review the information and reply within two working days. If additional details are required, we will contact you before proceeding.</p></div>
+              <div class="pane" lang="hu"><small>Hungarian · translation</small><p>Köszönjük, hogy felvette velünk a kapcsolatot. A pontos árajánlat elkészítéséhez kérjük, küldjön rövid leírást az igényelt szolgáltatásról, a kívánt teljesítési határidőről és az esetleges műszaki követelményekről. Az információkat áttekintjük, és két munkanapon belül válaszolunk. Ha további adatokra lesz szükség, a munka megkezdése előtt felvesszük Önnel a kapcsolatot.</p></div>
+            </div>
+          </article>
+          <article class="sample">
+            <div class="sample-header"><div><h3>Institutional information</h3><p>Formal / administrative text · sample 02</p></div><span class="pair">HU → EN</span></div>
+            <div class="sample-content">
+              <div class="pane" lang="hu"><small>Hungarian · source</small><p>A tájékoztató célja, hogy bemutassa a pályázati eljárás főbb lépéseit. A jelentkezőknek az űrlapot határidőig kell benyújtaniuk, és csatolniuk kell a felsorolt dokumentumokat. A hiányos pályázatok esetében a szervező egy alkalommal hiánypótlást kérhet. A döntésről minden jelentkező elektronikus értesítést kap.</p></div>
+              <div class="pane" lang="en"><small>English · translation</small><p>The purpose of this information notice is to outline the main steps of the application process. Applicants must submit the form by the deadline and attach the documents listed. If an application is incomplete, the organiser may request missing information once. All applicants will be notified of the decision electronically.</p></div>
+            </div>
+          </article>
+          <article class="sample">
+            <div class="sample-header"><div><h3>Travel information</h3><p>Tourism / visitor communication · sample 03</p></div><span class="pair">EL → HU</span></div>
+            <div class="sample-content">
+              <div class="pane" lang="el"><small>Greek · source</small><p>Οι επισκέπτες παρακαλούνται να βρίσκονται στο σημείο συνάντησης δεκαπέντε λεπτά πριν από την αναχώρηση. Η εκδρομή περιλαμβάνει μεταφορά και ξενάγηση, αλλά δεν περιλαμβάνει γεύματα ή προσωπικά έξοδα. Σε περίπτωση δυσμενών καιρικών συνθηκών, το πρόγραμμα ενδέχεται να τροποποιηθεί για λόγους ασφαλείας.</p></div>
+              <div class="pane" lang="hu"><small>Hungarian · translation</small><p>Kérjük a résztvevőket, hogy az indulás előtt tizenöt perccel érkezzenek meg a találkozási pontra. A kirándulás az utazást és az idegenvezetést tartalmazza, az étkezéseket és a személyes kiadásokat azonban nem. Kedvezőtlen időjárási körülmények esetén a program biztonsági okokból módosulhat.</p></div>
+            </div>
+          </article>
+        </div>
+        <p class="sample-notice">Portfolio demonstrations created for illustrative purposes. The texts are not presented as past client commissions.</p>
+      </div>
+    </section>
+    <section id="experience">
+      <div class="container">
+        <p class="eyebrow">Experience</p><h2>A multilingual career.</h2>
+        <div class="timeline">
+          <article class="job"><time datetime="2025-12">2025–2026</time><div><h3>RWS</h3><p>Hungarian Transcription<br>December 2025 – March 2026</p></div></article>
+          <article class="job"><time datetime="2022-08">2022</time><div><h3>Appen</h3><p>Hungarian Transcription QA<br>August – October 2022</p></div></article>
+          <article class="job"><time datetime="2019">2019</time><div><h3>Anett Tours · Greece</h3><p>Travel agency experience · Summer 2019</p></div></article>
+          <article class="job"><time datetime="2001">2001–2005</time><div><h3>Freelance Translator</h3><p>Self-employed translation work during university studies</p></div></article>
+          <article class="job"><time datetime="2000-06">2000–2001</time><div><h3>Dunaferr Rt. · EU Integration Office</h3><p>Translation &amp; office administration<br>1 June 2000 – 31 October 2001</p></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="container">
+        <p class="eyebrow">Get in touch</p>
+        <h2>Looking for thoughtful language support?</h2>
+        <p>I'm interested in remote translation, linguistic review, transcription and language quality projects. Please feel free to reach out by email.</p>
+        <a class="btn" href="mailto:writerkozma@gmail.com?subject=Translation%20project%20inquiry">Contact me by email <span aria-hidden="true">↗</span></a>
+        <a class="email" href="mailto:writerkozma@gmail.com">writerkozma@gmail.com</a>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container footer"><span>© <span id="year">2026</span> Tünde Kozma</span><span>Hungarian · English · Greek</span><a href="#top">Back to top ↑</a></div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
